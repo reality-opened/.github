@@ -1,0 +1,2 @@
+# .github
+General spatial intelligence 
